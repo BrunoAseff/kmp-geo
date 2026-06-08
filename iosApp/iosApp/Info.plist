@@ -5,6 +5,6 @@
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>O app precisa da sua localizacao para mostrar latitude e longitude em tempo real.</string>
+	<string>O app precisa da sua localização para mostrar latitude e longitude em tempo real.</string>
 </dict>
 </plist>

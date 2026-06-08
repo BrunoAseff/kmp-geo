@@ -47,7 +47,7 @@ class AndroidLocationRepository(
                 LocationPermissionStatus.Denied
             }
             if (!isGranted) {
-                mutableErrorMessage.value = "A permissao de localizacao foi negada no Android."
+                mutableErrorMessage.value = "A permissão de localização foi negada no Android."
             } else {
                 mutableErrorMessage.value = null
             }
@@ -62,7 +62,7 @@ class AndroidLocationRepository(
         }
 
         override fun onProviderDisabled(provider: String) {
-            mutableErrorMessage.value = "Ative um provedor de localizacao para continuar."
+            mutableErrorMessage.value = "Ative um provedor de localização para continuar."
         }
     }
 
@@ -83,7 +83,7 @@ class AndroidLocationRepository(
     override fun startLocationUpdates() {
         if (readPermissionStatus() != LocationPermissionStatus.Granted) {
             mutablePermissionStatus.value = LocationPermissionStatus.Denied
-            mutableErrorMessage.value = "Conceda a permissao de localizacao para iniciar o rastreamento."
+            mutableErrorMessage.value = "Conceda a permissão de localização para iniciar o rastreamento."
             return
         }
         if (isTracking) {
@@ -125,7 +125,7 @@ class AndroidLocationRepository(
             mutableCurrentLocation.value = lastKnownLocation.toDomain()
             mutableErrorMessage.value = null
         } else if (providerNames().isEmpty()) {
-            mutableErrorMessage.value = "Nenhum provedor de localizacao esta ativo no dispositivo."
+            mutableErrorMessage.value = "Nenhum provedor de localização está ativo no dispositivo."
         }
     }
 
@@ -155,4 +155,3 @@ class AndroidLocationRepository(
         longitude = longitude,
     )
 }
-

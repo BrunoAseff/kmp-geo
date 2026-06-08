@@ -92,7 +92,7 @@ private fun HeroSection(state: GeoDashboardState) {
                 fontWeight = FontWeight.Bold,
             )
             Text(
-                text = "Permissao, rastreamento e dashboard de coordenadas em Android e iOS com UI compartilhada.",
+                text = "Permissão, rastreamento e dashboard de coordenadas em Android e iOS com UI compartilhada.",
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onPrimary,
             )
@@ -123,15 +123,15 @@ private fun PermissionContent(
         ) {
             Text(
                 text = if (state.permissionStatus == LocationPermissionStatus.Denied) {
-                    "Permissao negada"
+                    "Permissão negada"
                 } else {
-                    "Permissao de localizacao necessaria"
+                    "Permissão de localização necessária"
                 },
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.SemiBold,
             )
             Text(
-                text = "O aplicativo precisa de acesso a localizacao para ler latitude e longitude do dispositivo.",
+                text = "O aplicativo precisa de acesso à localização para ler latitude e longitude do dispositivo.",
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -139,7 +139,7 @@ private fun PermissionContent(
                 onClick = onRequestPermission,
                 colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondary),
             ) {
-                Text("Solicitar permissao")
+                Text("Solicitar permissão")
             }
         }
     }
@@ -235,4 +235,3 @@ private fun CoordinateCard(
         }
     }
 }
-
