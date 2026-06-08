@@ -23,8 +23,8 @@ Aplicativo Kotlin Multiplatform com Compose Multiplatform para Android e iOS que
 
 ## Dificuldades encontradas
 
-- As dificuldades que encontrei foram principalmente entender o que deveria ficar no codigo compartilhado e o que precisava ser feito separado no Android e no iOS.
-- Tambem encontrei dificuldade no tratamento das permissoes de localizacao, porque cada plataforma tem seu proprio fluxo.
+- As dificuldades que encontramos foram principalmente entender o que deveria ficar no codigo compartilhado e o que precisava ser feito separado no Android e no iOS.
+- Tambem encontramos dificuldade no tratamento das permissoes de localizacao, porque cada plataforma tem seu proprio fluxo.
 - Outro ponto foi organizar a atualizacao da localizacao na tela sem misturar demais a parte visual com a parte de logica.
 
 ## Como executar
