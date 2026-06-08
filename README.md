@@ -17,14 +17,15 @@ Aplicativo Kotlin Multiplatform com Compose Multiplatform para Android e iOS que
 
 ## Decisoes tecnicas
 
-- Foi usada uma alternativa nativa ao MOKO Geo. O enunciado permite bibliotecas alternativas compativeis, e usar as APIs nativas reduziu dependencia externa e deixou o controle de permissoes mais claro.
-- A interface `LocationRepository` fica no modulo compartilhado. As implementacoes concretas ficam nas source sets de Android e iOS.
-- A UI foi mantida em Compose Multiplatform para maximizar reaproveitamento entre plataformas.
+- Foi usada uma estrutura separando `ui`, `domain` e `data` para deixar o codigo mais organizado.
+- A interface foi feita com Compose Multiplatform para compartilhar a maior parte da tela entre Android e iOS.
+- A localizacao foi tratada com implementacoes proprias para cada plataforma, mantendo uma interface comum no codigo compartilhado.
 
 ## Dificuldades encontradas
 
-- O repositorio local nao continha um projeto KMP inicial, apenas o PDF do enunciado. Foi necessario montar o app a partir de um scaffold Compose Multiplatform ja existente no ambiente.
-- Permissao e geolocalizacao exigem integracao nativa diferente em cada plataforma. A principal dificuldade foi manter uma API compartilhada simples sem acoplar a UI aos detalhes de Android/iOS.
+- As dificuldades que encontrei foram principalmente entender o que deveria ficar no codigo compartilhado e o que precisava ser feito separado no Android e no iOS.
+- Tambem encontrei dificuldade no tratamento das permissoes de localizacao, porque cada plataforma tem seu proprio fluxo.
+- Outro ponto foi organizar a atualizacao da localizacao na tela sem misturar demais a parte visual com a parte de logica.
 
 ## Como executar
 
@@ -44,4 +45,3 @@ Aplicativo Kotlin Multiplatform com Compose Multiplatform para Android e iOS que
 ### iOS
 
 Abra `iosApp/iosApp.xcodeproj` no Xcode e execute o target `iosApp`.
-
